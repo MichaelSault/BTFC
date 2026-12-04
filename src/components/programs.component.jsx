@@ -14,12 +14,12 @@ function Programs() {
       <div className="programsRow">
         <div className="alert">
           <span className="closebtn" onClick={(e) => {e.target.parentElement.style.display="none";}}>&times;</span> 
-          <strong><b>2027 Full Year Registration will open live on Nov. 28.</b></strong>
+          <strong><b>2027 Full Year Registration now closed.</b></strong>
           <hr/>
-          <p>Important Note: If you wish to register for the full year, you are <b>committing to full attendance throughout all training seasons: indoor, outdoor, and fall.</b> If you cannot commit to the full year please wait and register by seaon. Indoor Only registration will open mid December.</p>
+          <p>Please check back soon for more information about registration for the indoor only season.</p>
           <br/>
 
-          <a className='whiteText' trarget="_blank" href='https://www.trackie.com/club/2027-burlington-track-club-full-year-registration/1039548'><b><i>REGISTER HERE</i></b></a>
+          {/* <a className='whiteText' trarget="_blank" href='https://www.trackie.com/club/2027-burlington-track-club-full-year-registration/1039548'><b><i>REGISTER HERE</i></b></a> */}
                 
           <br/>
         </div>

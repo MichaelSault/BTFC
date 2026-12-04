@@ -28,7 +28,7 @@ function Registration() {
                             January - December<br/>
                             Junior - $425<br/>
                             Senior - $475<br/>
-                            <a className='registrationOpen whiteText' target="_blank" href='https://www.trackie.com/club/2027-burlington-track-club-full-year-registration/1039548/'><b><i>Registration Open</i></b></a>
+                            <a className='greyText' target="_blank" href=''><b><i>Registration Closed</i></b></a>
                         </p>
                     </div>
                     <div className='subRow'>
@@ -37,7 +37,7 @@ function Registration() {
                             January - April<br/>
                             Junior - $195<br/>
                             Senior - $225<br/>
-                            <a className='greyText' target="_blank" href='https://www.trackie.com/club/BTFC2026IndoorOnly'><b><i>Registration Closed</i></b></a>
+                            <a className='greyText' target="_blank" href=''><b><i>Registration Closed</i></b></a>
                         </p>
                     </div>
                     <div className='subRow'>
@@ -47,7 +47,7 @@ function Registration() {
                             Junior - $270<br/>
                             Senior - $300<br/>
                             {/* <a className='registrationOpen whiteText' target="_blank" href='https://www.trackie.com/club/2026-burlington-track-field-club-outdoor-only/1036151/'><b><i>Waitlist Only: Open April 6-April 13, 2026<br/></i></b></a> */}
-                            <a className='greyText' target="_blank" href='https://www.trackie.com/club/2026-burlington-track-field-club-outdoor-only/1036151/'><b><i>Registration Closed</i></b></a>
+                            <a className='greyText' target="_blank" href='/'><b><i>Registration Closed</i></b></a>
                         </p>
                     </div>
                     <div className='subRow'>
@@ -58,7 +58,7 @@ function Registration() {
                             September - December<br/>
                             Senior - $175<br/>
                             {/* <a className='registrationOpen whiteText' target="_blank" href='https://www.trackie.com/club/2026-burlington-track-field-club-fall-xc/1031234/'><b><i>Register Here (Opens August 4, 2026)<br/></i></b></a> */}
-                            <a className='greyText' target="_blank" href='https://www.trackie.com/club/2026-burlington-track-field-club-fall-xc/1031234/'><b><i>Registration Closed</i></b></a>
+                            <a className='greyText' target="_blank" href=''><b><i>Registration Closed</i></b></a>
                         </p>
                     </div>
                     <div className='disclaimerBox'>
