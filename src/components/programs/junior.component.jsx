@@ -44,7 +44,7 @@ function Junior() {
 
             <p className="teamText"><b>Racing:</b> Meets are on some weekends, schedule to come.</p>
 
-            <a target="_blank" href='https://www.trackie.com/club/2027-burlington-track-field-club-full-year-registration/1039548' className='teamButton'>REGISTER</a>
+            <a target="_blank" href='' className='teamButton'>REGISTER</a>
           </div>
         </div>
       </div>

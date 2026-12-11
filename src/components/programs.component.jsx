@@ -14,12 +14,14 @@ function Programs() {
       <div className="programsRow">
         <div className="alert">
           <span className="closebtn" onClick={(e) => {e.target.parentElement.style.display="none";}}>&times;</span> 
-          <strong><b>2027 Full Year Registration now closed.</b></strong>
+          <strong><b>Indoor Season Registration is now open for Sr. Distance and Sr. Sprint athletes!</b></strong>
           <hr/>
-          <p>Please check back soon for more information about registration for the indoor only season.</p>
+          <p>Unfortunatly, due to overwhelming demand, our Junior program is already at capacity, and we are unable to accept any new members at this time.
+          <br/>The Indoor Season runs from January through April.</p>
+          <p>Interested in joining us for the Outdoor Season? Registration details will be available in March.  Check back soon!</p>
           <br/>
 
-          {/* <a className='whiteText' trarget="_blank" href='https://www.trackie.com/club/2027-burlington-track-club-full-year-registration/1039548'><b><i>REGISTER HERE</i></b></a> */}
+          <a className='whiteText' trarget="_blank" href='https://www.trackie.com/club/2027-burlington-track-field-club-indoor-only-registration-junior-program-is-full/1039952/'><i>Sr. Athletes - <b>REGISTER HERE</b></i></a>
                 
           <br/>
         </div>

@@ -37,7 +37,8 @@ function Registration() {
                             January - April<br/>
                             Junior - $195<br/>
                             Senior - $225<br/>
-                            <a className='greyText' target="_blank" href=''><b><i>Registration Closed</i></b></a>
+                            <a className='registrationOpen whiteText' target="_blank" href='https://www.trackie.com/club/2027-burlington-track-field-club-indoor-only-registration-junior-program-is-full/1039952/'><b><i>Registration Open<br/></i></b></a>
+                            {/* <a className='greyText' target="_blank" href=''><b><i>Registration Closed</i></b></a> */}
                         </p>
                     </div>
                     <div className='subRow'>
