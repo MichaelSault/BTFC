@@ -29,7 +29,7 @@ function Directors() {
       <meta name="description" content="Meet the dedicated staff behind Burlington Track and Field Club. Discover our team of experienced coaches and administrators committed to fostering a thriving athletic community. Learn more about our programs and initiatives today!"/>
       <div className="directorsRow">
         <div className="bodTitleRow">
-          <h1 className="bodTitle">2026 BOARD OF DIRECTORS</h1>
+          <h1 className="bodTitle">2027 BOARD OF DIRECTORS</h1>
         </div>
         <div className="creditsRow desktopOnlyDOB">
           <div className="bodCentered1">
@@ -40,10 +40,10 @@ function Directors() {
             <BodTile name={"Tammy MacKenzie"} title={"Head Coach"} photo={Coach}/>
           </div>
           <div className="bodCentered2">
-            <BodTile name={"Nirup Urs"} title={"Director"} photo={Director1}/>
-            <BodTile name={"Heather Larsen"} title={"Director"} photo={Director2}/>
-            <BodTile name={"Sergio Costa"} title={"Director"} photo={Director3}/>
-            <BodTile name={"Claudio Leppe"} title={"Director"} photo={Director4}/>
+            <BodTile name={"Heather Larsen"} title={"Director"} photo={Director1}/>
+            <BodTile name={"Sergio Costa"} title={"Director"} photo={Director2}/>
+            <BodTile name={"Claudio Leppe"} title={"Director"} photo={Director3}/>
+            <BodTile name={"Hillary Farr"} title={"Director"} photo={Director4}/>
           </div>
         </div>
 
@@ -54,10 +54,10 @@ function Directors() {
             <BodTile name={"Angus Shuttleworth"} title={"Treasurer"} photo={Treasurer}/>
             <BodTile name={"Danielle Leahy Laughlin"} title={"Secretary"} photo={Secretary}/>
             <BodTile name={"Tammy MacKenzie"} title={"Head Coach"} photo={Coach}/>
-            <BodTile name={"Nirup Urs"} title={"Director"} photo={Director1}/>
-            <BodTile name={"Heather Larsen"} title={"Director"} photo={Director2}/>
-            <BodTile name={"Sergio Costa"} title={"Director"} photo={Director3}/>
-            <BodTile name={"Claudio Leppe"} title={"Director"} photo={Director4}/>
+            <BodTile name={"Heather Larsen"} title={"Director"} photo={Director1}/>
+            <BodTile name={"Sergio Costa"} title={"Director"} photo={Director2}/>
+            <BodTile name={"Claudio Leppe"} title={"Director"} photo={Director3}/>
+            <BodTile name={"Hillary Farr"} title={"Director"} photo={Director4}/>
           </div>
         </div>
       </div>
